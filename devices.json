@@ -1,6 +1,20 @@
 {
   "Xiaomi": [
     {
+      "name": "Poco F4 5G / Xiaomi Redmi K40s",
+      "codename": "munch",
+      "maintainer": "Kenskuyy",
+      "github": "https://github.com/Kenaidi01",
+      "telegram": "https://t.me/Kenskuyy",
+      "supported_versions": [
+        {
+          "version_code": "7.0",
+          "stable": true,
+          "deprecated": false
+        }
+      ]
+    },
+    {
       "name": "Poco F5 / Redmi Note 12 Turbo",
       "codename": "marble",
       "maintainer": "Ashwani",
@@ -28,7 +42,7 @@
         }
       ]
     },
-      {
+    {
       "name": "Xiaomi 12T Pro",
       "codename": "diting",
       "maintainer": "Jezzay097",
@@ -84,7 +98,7 @@
         }
       ]
     },
-        {
+    {
       "name": "Redmi K20 Pro",
       "codename": "raphael",
       "maintainer": "BULLA",
@@ -111,8 +125,8 @@
           "deprecated": false
         }
       ]
-     },
-     {
+    },
+    {
       "name": "POCO X5 PRO 5G",
       "codename": "redwood",
       "maintainer": "BlueHeart016",
@@ -125,7 +139,7 @@
           "deprecated": false
         }
       ]
-       },
+    },
     {
       "name": "Nothing Phone (3a) Lite",
       "codename": "Galaxian",
